@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(68, 68, 109);
+    
+}
+a, p, h2, strong, em, li, ul, label, select, input, h1, img{
+    background-color: white;
+}
+ul{
+    list-style-type: none;
+}
+input{
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+
+#navigation-buttons{
+    text-align: center;
+    border: 1px solid gray;
+    padding: 16px;
+    margin: 20px auto;
+    width:1000px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+    background-color: white;
+}
+Header {
+    text-align: center;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid gray;
+    width:900px;
+    margin: 20px auto;
+    background-color: white;
+}
+#personal-info{
+    text-align: center;
+    border: 1px solid gray;
+    padding: 16px;
+    margin: 20px auto;
+    width:900px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+    background-color: white;
+}
+#education{
+    text-align: center;
+    padding:16px;
+    border: 1px solid gray;
+    width: 900px;
+    margin:16px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+    background-color: white;
+}
+#work-experience{
+    text-align: center;
+    padding:16px;
+    border: 1px solid gray;
+    width:900px;
+    margin: 16px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+    background-color: white;
+}
+#skills{
+    text-align: center;
+    padding: 16px;
+    border: 1px solid gray;
+    width: 900px;
+    margin:16px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+    background-color: white;
+}
+#projects{
+    text-align: center;
+    border: 1px solid gray;
+    padding:16px;
+    margin: 16px auto;
+    width: 900px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+    background-color: white;
+}
+#additional-info{
+    text-align: center;
+    border: 1px solid gray;
+    padding:16px;
+    margin:16px auto;
+    width:900px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+    background-color: white;
+}
+#contact{
+    text-align: center;
+    border: 1px solid gray;
+    padding:16px;
+    margin:16px auto;
+    width:900px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+    background-color: white;
+}
+#feedback{
+    text-align: center;
+    border: 1px solid gray;
+    padding:16px;
+    margin:16px auto;
+    width:900px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+#send-button{
+    background-color: rgb(112, 112, 255);
+    color:white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 6px auto;
+}
+#send-button:hover{
+    cursor: pointer;
+    background-color: rgb(60, 60, 112);
+    padding: 15px 20px;
+}

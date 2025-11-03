@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylehw1.css">
+    <title>ДЗ1</title>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav id="navigation-buttons">
+        <a href="#personal-info">О себе</a>
+        <a href="#education">Образование</a>
+        <a href="#work-experience">Опыт работы</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a> 
+        <a href="#additional-info">Дополнительная информация</a>
+        <a href="#contact">Контакты</a> 
+        <a href="#feedback">Обратная связь</a>        
+    </nav>
+    <!-- Заголовок -->
+    <Header>
+        <h1>Татарников Максим</h1>
+        <strong>Начинающий программный инженер, желающий развиваться в сфере веб-разработки.</strong>
+    </Header>
+    <!-- Основная информация -->
+    <main>
+        <section id="personal-info">
+        <h2>О себе</h2>
+        <p>Дата рождения: 10.12.2007</p>
+        <p>Город: Одинцово</p>
+        <p>Тг: @tatarility</p>
+        <p>Телефон: +79155721119</p>
+        <p>Почта: maaltatarnikov@edu.hse.ru</p>
+        <a href="https://vk.com/tatarility">Страница ВК</a><br>
+        <img src="photo_2025-10-05 19.45.07.jpeg" alt="QRC_tg" width="200">
+    </section>
+    <section id="education">
+        <h2>Образование</h2>
+        <strong>ВУЗ: </strong><em>Национальный исследовательский университет «Высшая школа экономики» (НИУ ВШЭ) <br></em>
+        <strong>Период обучения: </strong><em>2025-2029<br></em>
+        <strong>Специальность: </strong><em>Программная инженерия (Факультет компьютерных наук)<br></em>
+    </section>
+    <section id="work-experience">
+        <h2>Опыт работы</h2>
+        <strong>"Microsoft"</strong>
+        <em>Dev-Ops инженер</em>
+        <p>Обязанности:</p>
+        <ul>
+            <li>Автоматизация процессов</li>
+            <li>Управление инфраструктурой</li>
+            <li>Взаимодействие и оптимизация</li>
+            <li>Мониторинг и безопасность</li>
+        </ul>
+    </section>
+    <section id="skills">
+        <h2>Навыки</h2>
+        <p>Владею:</p>
+        <ul>
+            <li><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1200px-Python-logo-notext.svg.png" alt="Python-logo" width="17px"> Python</li>
+            <li><img src="https://images.icon-icons.com/2415/PNG/512/csharp_plain_logo_icon_146577.png" alt="C#-logo" width="20px"> C#</li>
+            <li><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/926px-C_Programming_Language.svg.png" alt="C-logo" width="20px"> C</li>
+            <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4t2BuTMC5J1KrFyFWbDqazMSDbnaJ6x06YA&s" alt="html-logo" width="23px"> html</li>
+        </ul>
+    </section> 
+    <section id="projects">
+        <h2>Мои проекты</h2>
+        <a href="https://news.microsoft.com/ru-ru/tag/azure-space/">Azure Space<br></a>
+        <em>Стратегия Microsoft, объединяющая облачные вычисления и космические технологии для создания инновационных решений, таких как спутниковые сети.</em>
+    </section>
+    </main>
+    <!-- Дополнительная информация -->
+    <aside id="additional-info">
+        <h2>Дополнительная информация</h2>
+        <p>Люблю играть в кс, хожу в тренажерный зал.</p>
+    </aside>
+    <footer id="contact">
+        <h2>Контакты</h2>
+        <p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQertiLaqL6t0IcWBd3EKEh5y74-JoEv6UcWQ&s" alt="Email" width="15px"> maaltatarnikov@edu.hse.ru</p>
+        <p><img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Phone_icon.png" alt="Number" width="15px"> +79155721119</p>
+    </footer> 
+    <!-- Форма для обратной связи -->
+    <form id="feedback">
+        <h2>Обратная связь</h2><br>
+        <label for="name">
+            Имя: <input type="text" id="name">
+        </label><br>
+        <label for="email">
+            Email: <input type="email" id="email">
+        </label><br>
+        <label for="message">
+            Сообщение: <input type="textarea" id="message">
+        </label><br>
+        <label for="position">Выберите должность:
+            <select id="position" name="position">
+                <option value="developer">Разработчик</option>
+                <option value="designer">Дизайнер</option>
+                <option value="Manager">Менеджер</option>
+            </select>
+        </label><br>
+        <button id="send-button">Отправить</button>
+    </form>
+</body>
+</html>
